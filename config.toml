@@ -1,0 +1,15 @@
+# Silver Tongue settings. Everything runs on this machine.
+
+[server]
+port = 8765
+
+[llm]
+# "lmstudio" starts LM Studio's server and loads the model for you, and unloads it on exit.
+# "external" talks to any OpenAI-compatible server you run yourself (Ollama: http://localhost:11434/v1).
+provider = "lmstudio"
+base_url = "http://localhost:1234/v1"
+model = "google/gemma-4-e4b"
+context = 6144
+
+[speech]
+whisper = "small.en"     # base.en is about twice as fast, medium.en is more accurate
